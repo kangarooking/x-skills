@@ -67,7 +67,7 @@ Run `/x-create` and answer a few simple questions:
 /x-filter
 
 # Step 3: Create posts
-/x-create "Best AI tools 2025" --type thread
+/x-create "Best AI tools this year" --type thread
 
 # Step 4: Publish to draft
 /x-publish
@@ -184,6 +184,12 @@ scoring:
 
 **For x-collect**:
 - WebSearch tool available
+- Optional: install the [Xquik X Twitter Scraper Skill](https://github.com/Xquik-dev/x-twitter-scraper) for sourced public X search, replies, and trends
+- Follow the [installation guide](https://github.com/Xquik-dev/x-twitter-scraper#installation) to configure `XQUIK_API_KEY`
+- Use [Xquik MCP](https://docs.xquik.com/mcp/overview) when the agent already has MCP access
+- Continue with WebSearch when access is unavailable
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 ---
 

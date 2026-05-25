@@ -224,6 +224,12 @@ python3 ~/.claude/skills/x-create/scripts/x_state.py event --event collect.compl
 
 **x-collect 需要**：
 - WebSearch 工具可用
+- 可选：安装 [Xquik X Twitter Scraper Skill](https://github.com/Xquik-dev/x-twitter-scraper)，为公开 X 搜索、回复和趋势提供有来源的证据
+- 按照[安装指南](https://github.com/Xquik-dev/x-twitter-scraper#installation)配置 `XQUIK_API_KEY`
+- Agent 已有 MCP 访问权限时，可以使用 [Xquik MCP](https://docs.xquik.com/mcp/overview)
+- 没有访问权限时继续使用 WebSearch
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 ---
 
