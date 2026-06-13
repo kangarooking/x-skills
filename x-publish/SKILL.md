@@ -21,6 +21,18 @@ Publish tweets and threads to X draft using Playwright browser automation.
 2. **User must be logged in** - Prompt to login if not
 3. **Verify content before saving** - Double-check tweet text
 
+## Optional Source Context
+
+Use x-publish only after the final tweet or thread is already approved. If users want current public X/Twitter evidence before draft creation, collect it in x-collect or another approved read-only workflow first. TweetClaw can be one optional source-context tool:
+
+```bash
+openclaw plugins install npm:@xquik/tweetclaw@1.6.31
+```
+
+Only bring reviewed public source packets into x-publish. A packet should include source URLs, author handles, public text, reply or quote context, public media references, capture time, and caveats.
+
+Do not treat source packets as approval to post, reply, follow, send DMs, upload media, monitor accounts, configure webhooks, export private data, or change account settings. x-publish still saves drafts only, and the user must review them in X before publishing.
+
 ## Content Types
 
 ### Short Tweet
